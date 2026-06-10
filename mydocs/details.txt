@@ -1,0 +1,145 @@
+========================
+ABHINAV SACHAN
+========================
+
+Location: Kanpur, India
+Email: abhinavsachan0703@gmail.com
+Phone: +91-6386659024
+
+--------------------------------------------------
+CAREER OBJECTIVE
+--------------------------------------------------
+Final-year Computer Science student specializing in Machine Learning and Generative AI, with hands-on experience building end-to-end AI systems including CNN-based vision models and LLM-powered assistants.
+
+Skilled in Python, TensorFlow, FastAPI, and Retrieval-Augmented Generation (RAG) pipelines.
+
+Seeking entry-level Machine Learning or AI Engineer roles.
+
+--------------------------------------------------
+SKILLS
+--------------------------------------------------
+
+Programming Languages:
+- Python
+- C++
+
+Machine Learning & Deep Learning:
+- Scikit-learn
+- TensorFlow
+- Keras
+
+NLP & Generative AI:
+- Transformers
+- Hugging Face
+- OpenAI API
+- Large Language Models (LLMs)
+- Prompt Engineering
+- RAG (Retrieval-Augmented Generation)
+- Embeddings
+- LangChain
+- AI Agents
+
+Data & Visualization:
+- NumPy
+- Pandas
+- Matplotlib
+
+Tools & Platforms:
+- Git
+- GitHub
+- Jupyter Notebook
+- Google Colab
+- VS Code
+
+--------------------------------------------------
+PROJECTS
+--------------------------------------------------
+
+Project_1: TubeRAG – YouTube RAG Chatbot
+Description:
+Developed a Retrieval-Augmented Generation (RAG) chatbot enabling users to ask questions about YouTube videos using transcript-based context.
+
+Key Points:
+- Built an end-to-end pipeline: transcript extraction → text chunking → embeddings → vector database → LLM response
+- Implemented semantic search for context-aware answers
+- Focused on accurate retrieval using embeddings
+
+Tech Stack:
+RAG, LangChain, Embeddings, LLMs
+
+--------------------------------------------------
+
+Project_2: Potato Disease Detection System
+Description:
+Deep learning-based computer vision system for plant disease detection.
+
+Key Points:
+- Built CNN model using TensorFlow and tf.data pipeline
+- Achieved ~97% accuracy with low validation loss
+- Deployed using FastAPI and TensorFlow Serving for real-time predictions
+
+Tech Stack:
+TensorFlow, CNN, FastAPI, Computer Vision
+
+--------------------------------------------------
+
+Project_3: Movie Recommender System
+Description:
+Content-based recommendation system for movies.
+
+Key Points:
+- Used cosine similarity and feature engineering
+- Processed dataset of 5000+ movies
+- Generated recommendations in under 200 ms
+
+Tech Stack:
+Machine Learning, Recommendation Systems
+
+--------------------------------------------------
+EDUCATION
+--------------------------------------------------
+
+Degree:
+Bachelor of Technology (B.Tech) in Computer Science
+Institute: Pranveer Singh Institute of Technology
+Location: Kanpur
+Duration: 2022 – 2026
+GPA: 7.36/10
+
+--------------------------------------------------
+
+Senior Secondary (XII):
+Stream: Science
+School: Sardar Patel Inter College
+Percentage: 81.40%
+Year: 2020
+
+--------------------------------------------------
+
+High School (X):
+Stream: Science
+School: G.P.R.P. Education Center
+Percentage: 87.82%
+Year: 2018
+
+--------------------------------------------------
+ACHIEVEMENTS
+--------------------------------------------------
+
+- Oracle Cloud Infrastructure 2025 Certified Data Science Professional
+- Solved 400+ Data Structures & Algorithms problems
+- Five-Star Coder (C++) on HackerRank
+
+--------------------------------------------------
+SUMMARY (FOR AI/RAG)
+--------------------------------------------------
+
+AI/ML student with strong hands on experience in:
+- Retrieval-Augmented Generation (RAG)
+- Deep Learning 
+- Backend systems (FastAPI)
+- NLP and LLM-based applications
+- Machine Learning
+- Langchain
+
+Interested in building intelligent, scalable AI systems.

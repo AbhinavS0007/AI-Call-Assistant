@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment Variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Database
+*.db
+*.sqlite3
+
+# Uploaded Files
+uploads/
+data/
+documents/
+
+# PDF Files (if users upload PDFs)
+*.pdf
+
+# Vector Databases (for RAG)
+chroma_db/
+faiss_index/
+vectorstore/
+storage/
+index/
+
+# LangChain / LlamaIndex
+.persist/
+.llama_index/
+
+# Cache
+.cache/
+
+# Temporary Files
+temp/
+tmp/
+
+# Secrets
+secrets.json
+credentials.json
+
+# Generated embeddings
+embeddings/
